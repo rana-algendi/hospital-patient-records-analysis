@@ -1,0 +1,83 @@
+{
+ "name": "Olive Beige",
+ "dataColors": [
+  "#6B7F4A",
+  "#A9B88F",
+  "#B98A6A",
+  "#E3D5B8",
+  "#8E9F6E",
+  "#D3A98C",
+  "#56663B",
+  "#C7B68F"
+ ],
+ "background": "#FFFEFA",
+ "foreground": "#3A3F2C",
+ "tableAccent": "#6B7F4A",
+ "textClasses": {
+  "title": {
+   "fontFace": "Segoe UI Semibold",
+   "color": "#3A3F2C",
+   "fontSize": 13
+  },
+  "label": {
+   "fontFace": "Segoe UI",
+   "color": "#3A3F2C"
+  },
+  "callout": {
+   "fontFace": "Segoe UI Semibold",
+   "color": "#6B7F4A",
+   "fontSize": 28
+  }
+ },
+ "visualStyles": {
+  "page": {
+   "*": {
+    "background": [
+     {
+      "color": {
+       "solid": {
+        "color": "#F7F3E9"
+       }
+      },
+      "transparency": 0
+     }
+    ],
+    "outspace": [
+     {
+      "color": {
+       "solid": {
+        "color": "#F7F3E9"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "*": {
+   "*": {
+    "background": [
+     {
+      "show": true,
+      "color": {
+       "solid": {
+        "color": "#FFFEFA"
+       }
+      },
+      "transparency": 0
+     }
+    ],
+    "border": [
+     {
+      "show": true,
+      "color": {
+       "solid": {
+        "color": "#E3D5B8"
+       }
+      },
+      "radius": 8
+     }
+    ]
+   }
+  }
+ }
+}
